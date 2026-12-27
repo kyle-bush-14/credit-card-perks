@@ -6,11 +6,11 @@
   "scripts": {
     "build": "tsc -b"
   },
-  "devDependencies": {
-    "drizzle-kit": "1.0.0-rc.6"
-  },
   "dependencies": {
     "dotenv": "^18.0.10",
     "drizzle-orm": "1.0.0-rc.6"
+  },
+  "devDependencies": {
+    "drizzle-kit": "1.0.0-rc.6"
   }
 }
