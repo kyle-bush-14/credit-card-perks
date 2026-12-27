@@ -12,6 +12,10 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "oxfmt": "^0.84.0",
-    "oxlint": "^1.98.0"
+    "oxlint": "^1.98.0",
+    "tsx": "^4.23.16"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
   }
 }
